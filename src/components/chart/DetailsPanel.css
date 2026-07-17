@@ -1,0 +1,75 @@
+.details-panel {
+  border-left: 1px solid var(--border);
+  background: var(--bg-elevated);
+  min-height: 0;
+  overflow: auto;
+}
+
+.details-panel__head {
+  padding: 14px 14px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.details-panel__head h2 {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.details-panel__body {
+  padding: 16px 14px;
+}
+
+.details-panel__name {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.details-panel__meta {
+  margin: 6px 0 0;
+  color: var(--text-dim);
+  font-size: 0.8rem;
+}
+
+.details-panel__price {
+  margin: 18px 0 0;
+  font-size: 1.65rem;
+  font-weight: 500;
+}
+
+.details-panel__chg {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+}
+
+.details-panel__stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 24px 0 0;
+}
+
+.details-panel__stats dt {
+  color: var(--text-dim);
+  font-size: 0.75rem;
+  margin-bottom: 4px;
+}
+
+.details-panel__stats dd {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.details-panel__note {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
